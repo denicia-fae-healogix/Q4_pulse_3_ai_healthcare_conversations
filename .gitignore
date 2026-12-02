@@ -1,0 +1,17 @@
+# Block everything by default
+*
+!*/
+# Allow only these
+!.gitignore
+!.nojekyll
+!README.md
+!index.html
+!part3/index.html
+!part3a/index.html
+!part3b/index.html
+!build/*.py
+!build/*.html
+!scripts/**/*.Rmd
+!scripts/**/*.R
+!scripts/environment.yml
+!data/public/*.json

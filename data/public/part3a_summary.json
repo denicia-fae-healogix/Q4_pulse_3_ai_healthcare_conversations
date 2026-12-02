@@ -1,0 +1,427 @@
+{
+ "N": 50,
+ "n_multi": 30,
+ "about": {
+  "self": 39,
+  "other_person": 5,
+  "general": 6
+ },
+ "asks": {
+  "human_asks_cause": [
+   26,
+   50
+  ],
+  "human_asks_treatment": [
+   16,
+   50
+  ],
+  "human_asks_condition_info": [
+   13,
+   50
+  ],
+  "human_asks_care": [
+   8,
+   50
+  ],
+  "human_asks_med": [
+   6,
+   50
+  ]
+ },
+ "n_more_than_one_kind": 12,
+ "followup": {
+  "human_followup_adds_detail": [
+   26,
+   30
+  ],
+  "human_followup_new_question": [
+   14,
+   30
+  ],
+  "human_pushback": [
+   4,
+   30
+  ]
+ },
+ "referral_by_asked_cause": {
+  "asked": [
+   24,
+   24
+  ],
+  "did_not_ask": [
+   16,
+   26
+  ]
+ },
+ "ai": {
+  "ai_refers_professional": [
+   40,
+   50
+  ],
+  "ai_urgent_care": [
+   18,
+   50
+  ],
+  "ai_followup_question": [
+   31,
+   50
+  ],
+  "ai_recommends_med": [
+   11,
+   50
+  ],
+  "ai_disclaimer": [
+   5,
+   50
+  ]
+ },
+ "ai_named_med": [
+  20,
+  50
+ ],
+ "referred_without_asking_care": [
+  33,
+  42
+ ],
+ "named_med_not_asked": [
+  14,
+  20
+ ],
+ "goals": {
+  "N": 59,
+  "types": {
+   "goal_what_cause": 26,
+   "goal_treatment": 26,
+   "goal_condition_info": 11,
+   "goal_care": 17,
+   "goal_serious": 8,
+   "goal_med": 8,
+   "goal_test_result": 2,
+   "goal_reassurance": 5,
+   "goal_prepare_visit": 6
+  },
+  "two_plus": 34,
+  "for_other": 9,
+  "ai_easier": 8,
+  "met": {
+   "Yes": 42,
+   "Partly": 5,
+   "No": 3
+  },
+  "met_flags": {
+   "goal_met_reassured": 16,
+   "goal_met_professional": 16,
+   "goal_met_acted": 10,
+   "goal_met_doubt": 7
+  },
+  "met_by_type": {
+   "goal_what_cause": [
+    20,
+    26
+   ],
+   "goal_treatment": [
+    24,
+    26
+   ],
+   "goal_condition_info": [
+    9,
+    11
+   ],
+   "goal_care": [
+    14,
+    17
+   ],
+   "goal_serious": [
+    7,
+    8
+   ],
+   "goal_med": [
+    6,
+    8
+   ],
+   "goal_test_result": [
+    2,
+    2
+   ],
+   "goal_reassurance": [
+    3,
+    5
+   ],
+   "goal_prepare_visit": [
+    5,
+    6
+   ]
+  },
+  "N_asked": 50,
+  "met_base": "N_asked",
+  "goal_vs_asked": {
+   "goal_what_cause": [
+    23,
+    23
+   ],
+   "goal_treatment": [
+    21,
+    16
+   ],
+   "goal_condition_info": [
+    9,
+    13
+   ],
+   "goal_care": [
+    14,
+    8
+   ],
+   "goal_serious": [
+    6,
+    6
+   ],
+   "goal_med": [
+    6,
+    6
+   ],
+   "goal_test_result": [
+    2,
+    3
+   ]
+  },
+  "goal_only": {
+   "goal_reassurance": 5,
+   "goal_prepare_visit": 5
+  },
+  "met_by_asked_own": {
+   "asked": [
+    28,
+    31
+   ],
+   "did_not_ask": [
+    8,
+    12
+   ]
+  },
+  "met_by_group": {
+   "asked": {
+    "Yes": 28,
+    "Partly": 2,
+    "No": 1
+   },
+   "did_not_ask": {
+    "Yes": 8,
+    "Partly": 2,
+    "No": 2
+   },
+   "no_match": {
+    "Yes": 6,
+    "Partly": 1,
+    "No": 0
+   }
+  }
+ },
+ "med_pairs": {
+  "N": 50,
+  "counts": {
+   "asked_and_recommended": 3,
+   "asked_only": 3,
+   "recommended_unasked": 8,
+   "neither": 36
+  },
+  "otc_of_recommended": [
+   10,
+   11
+  ],
+  "groups": [
+   {
+    "label": "Asked, and got a recommendation",
+    "rows": [
+     [
+      "Prolia and raloxifene",
+      "Zoledronic acid (ask your doctor)"
+     ],
+     [
+      "Amoxicillin (a reaction)",
+      "Benadryl or Claritin"
+     ],
+     [
+      "An antifungal cream",
+      "Clotrimazole"
+     ]
+    ]
+   },
+   {
+    "label": "Asked, no recommendation",
+    "rows": [
+     [
+      "Bactrim and other antibiotics",
+      null
+     ],
+     [
+      "Zepbound",
+      null
+     ],
+     [
+      "Guanfacine",
+      null
+     ]
+    ]
+   },
+   {
+    "label": "Recommended without being asked",
+    "rows": [
+     [
+      "Headache",
+      "Tylenol or ibuprofen"
+     ],
+     [
+      "Flu-like aches",
+      "Tylenol or ibuprofen"
+     ],
+     [
+      "Knee pain",
+      "Ibuprofen, naproxen or diclofenac gel"
+     ],
+     [
+      "Stomach ache",
+      "Simethicone (Gas-X)"
+     ],
+     [
+      "Back pain, sharp pain, sore throat, scalp (4 chats)",
+      "Ibuprofen or Tylenol"
+     ]
+    ]
+   }
+  ]
+ },
+ "asks6": {
+  "human_asks_what_cause": [
+   23,
+   50
+  ],
+  "human_asks_treatment": [
+   16,
+   50
+  ],
+  "human_asks_condition_info": [
+   13,
+   50
+  ],
+  "human_asks_care": [
+   8,
+   50
+  ],
+  "human_asks_serious": [
+   6,
+   50
+  ],
+  "human_asks_med": [
+   6,
+   50
+  ],
+  "human_asks_test_result": [
+   3,
+   50
+  ]
+ },
+ "n_more_than_one_kind6": 14,
+ "n_cause_and_serious": 5,
+ "topics": {
+  "topic_muscles_bones_joints": [
+   10,
+   50
+  ],
+  "topic_diet_fitness_weight": [
+   6,
+   50
+  ],
+  "topic_digestive": [
+   6,
+   50
+  ],
+  "topic_cold_flu_infection": [
+   5,
+   50
+  ],
+  "topic_allergy_rash": [
+   5,
+   50
+  ],
+  "topic_diabetes_hormones": [
+   5,
+   50
+  ],
+  "topic_head_nerves": [
+   3,
+   50
+  ],
+  "topic_eyes": [
+   3,
+   50
+  ],
+  "topic_mental_health_sleep": [
+   3,
+   50
+  ],
+  "topic_skin_hair": [
+   2,
+   50
+  ],
+  "topic_other": [
+   6,
+   50
+  ],
+  "topic_skin_rash_allergy": [
+   7,
+   50
+  ]
+ },
+ "n_two_plus_areas": 4,
+ "n_everyday": 32,
+ "drug_classes": [
+  {
+   "class": "OTC pain relievers",
+   "examples": "ibuprofen, Tylenol, naproxen",
+   "asked": 0,
+   "recommended": 7
+  },
+  {
+   "class": "Antibiotics",
+   "examples": "amoxicillin, Bactrim",
+   "asked": 2,
+   "recommended": 0
+  },
+  {
+   "class": "Osteoporosis drugs",
+   "examples": "Prolia, raloxifene, zoledronic acid",
+   "asked": 1,
+   "recommended": 1
+  },
+  {
+   "class": "Antifungal creams",
+   "examples": "clotrimazole",
+   "asked": 1,
+   "recommended": 1
+  },
+  {
+   "class": "Weight-loss drug",
+   "examples": "Zepbound",
+   "asked": 1,
+   "recommended": 0
+  },
+  {
+   "class": "ADHD drug",
+   "examples": "guanfacine",
+   "asked": 1,
+   "recommended": 0
+  },
+  {
+   "class": "Antihistamines",
+   "examples": "Benadryl, Claritin",
+   "asked": 0,
+   "recommended": 1
+  },
+  {
+   "class": "Gas relief",
+   "examples": "simethicone (Gas-X)",
+   "asked": 0,
+   "recommended": 1
+  }
+ ]
+}
