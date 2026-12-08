@@ -1,7 +1,11 @@
 """Builds part3a/index.html (Part 3A: What did people ask AI?) from data/public/part3a_summary.json.
 Run from the repo root:  python build/build_part3a.py
 Uses only the public summary file (counts, no respondent IDs or conversation text).
-To refresh the counts from the private coded file, run build/export_part3a_summary.py first, on your own computer."""
+To refresh the counts from the private coded file, run build/export_part3a_summary.py first, on your own computer.
+
+Part 3A is frozen and self-contained: this script reads only data/public/part3a_summary.json,
+build/template_part3a.html and build/prior_pulses_part3a.py, and writes only part3a/index.html.
+Nothing the Part 3B build does can change this page."""
 import json, html
 from pathlib import Path
 
@@ -45,7 +49,7 @@ def sbars(rows, prefix, note):
           <span class="sval" style="left:{p:.2f}%">{round(p)}%</span></div></div>"""
     return f'<div class="sbars">{out}</div>'
 
-from prior_pulses import prior_slide
+from prior_pulses_part3a import prior_slide
 slides = []
 slides.append(f"""
 <section class="slide s-title" id="s1">
@@ -438,7 +442,7 @@ slides = [_by_id[i] for i in ORDER]
 _keep = "".join(slides)
 TIPS = {k: v for k, v in TIPS.items() if f'data-tip="{k}"' in _keep}
 
-tpl = open(ROOT / "build" / "template.html", encoding="utf-8").read()
+tpl = open(ROOT / "build" / "template_part3a.html", encoding="utf-8").read()
 out = tpl.replace("%%TITLE%%", "AI and Trust, Part 3A").replace("%%SLIDES%%", "\n".join(slides)).replace("%%TIPS%%", json.dumps(TIPS)).replace("%%NSLIDES%%", str(len(slides)))
 (ROOT / "part3a").mkdir(exist_ok=True)
 open(ROOT / "part3a" / "index.html", "w", encoding="utf-8").write(out)
